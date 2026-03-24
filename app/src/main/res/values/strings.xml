@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">TimeCapsule</string>
+
+    <!-- MainActivity -->
+    <string name="timeline_title">My Timeline</string>
+    <string name="add_memory_button">Add Memory</string>
+    <string name="no_memories">No memories yet. Start creating yours!</string>
+
+    <!-- AddMemoryActivity -->
+    <string name="add_memory_title">Add New Memory</string>
+    <string name="memory_title_hint">Memory Title</string>
+    <string name="memory_description_hint">Memory Description</string>
+    <string name="memory_location_hint">Location (optional)</string>
+    <string name="save_button">Save Memory</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="image_path_label">Image: %1$s</string>
+
+    <!-- DetailActivity -->
+    <string name="view_memory_title">Memory Details</string>
+    <string name="delete_button">Delete</string>
+    <string name="edit_button">Edit</string>
+
+    <!-- Messages -->
+    <string name="memory_saved">Memory saved successfully!</string>
+    <string name="memory_deleted">Memory deleted</string>
+    <string name="error_save">Error saving memory. Please try again.</string>
+    <string name="error_delete">Error deleting memory.</string>
+    <string name="memory_date_label">Date: </string>
+    <string name="memory_location_label">Location: </string>
+</resources>
